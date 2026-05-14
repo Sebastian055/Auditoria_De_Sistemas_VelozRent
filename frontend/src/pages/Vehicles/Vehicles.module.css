@@ -1,0 +1,68 @@
+.vehiclesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 400px);
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.pageHeader {
+  margin-bottom: 2.5rem;
+}
+
+.pageTitle {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1A1A2E;
+  margin-bottom: 0.5rem;
+}
+
+.pageSubtitle {
+  color: #6B7280;
+  font-size: 1rem;
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  padding: 1.25rem;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #E5E7EB;
+}
+
+.filterSelect {
+  padding: 0.6rem 1rem;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  color: #374151;
+  background: white;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.filterSelect:focus {
+  border-color: #00A650;
+}
+
+.resultsCount {
+  font-size: 0.9rem;
+  color: #6B7280;
+  margin-bottom: 1.5rem;
+}
+
+.noResults {
+  text-align: center;
+  padding: 5rem 2rem;
+  color: #6B7280;
+}
+
+.noResultsIcon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
